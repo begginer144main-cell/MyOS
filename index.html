@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyOS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="boot" class="boot" aria-live="polite">
+    <div class="boot-panel">
+      <div class="mark">MY</div>
+      <h1>MyOS</h1>
+      <p id="boot-copy">A private desktop recovered from a half-saved session.</p>
+      <div class="boot-actions">
+        <button id="start-button" type="button">Start session</button>
+        <button id="reset-button" class="ghost" type="button">Reset memory</button>
+      </div>
+      <div class="boot-meta">
+        <span id="visit-count">0 previous visits</span>
+        <span>Build 04.19.26</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="desktop" class="desktop is-hidden" aria-label="MyOS desktop">
+    <div class="wallpaper" aria-hidden="true"></div>
+    <section id="icons" class="icons" aria-label="Desktop icons"></section>
+    <section id="windows" class="windows" aria-live="polite"></section>
+
+    <footer class="taskbar">
+      <button id="menu-button" class="start" type="button">MyOS</button>
+      <div id="task-list" class="task-list" aria-label="Open windows"></div>
+      <div class="status">
+        <span id="signal">calm</span>
+        <span id="clock"></span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="save.js"></script>
+  <script src="entity.js"></script>
+  <script src="browser.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

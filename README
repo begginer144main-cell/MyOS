@@ -1,0 +1,198 @@
+# MyOS — A Haunted Offline Desktop Experience
+
+> *“A private desktop recovered from a half-saved session.”*
+
+MyOS is a creepy retro-inspired browser game / interactive desktop simulation built with plain HTML, CSS, and JavaScript.
+It looks like a tiny operating system… but the more you explore, the more the system starts reacting to you.
+
+Open files. Search strange things. Trigger hidden events.
+And maybe don’t open `dont_open.txt`.
+
+---
+
+## ✨ Features
+
+* 🖥️ Retro desktop-style interface
+* 🪟 Draggable window system
+* 📁 Interactive desktop icons & files
+* 🌐 Tiny fake offline browser (“LocalNet”)
+* 👁️ Reactive entity system with dynamic dialogue
+* 💾 Persistent save data & memory tracking
+* 🔓 Hidden files and secrets
+* ⚠️ Increasing “weirdness” system
+* 🧠 Multiple atmospheric scripted events
+* ⌛ Idle detection and system reactions
+* 🎭 Psychological horror / liminal vibes
+
+---
+
+## 📸 Core Apps & Files
+
+### `browser.app`
+
+A fake offline search engine where certain searches trigger hidden responses.
+
+Try searching:
+
+* `help`
+* `memory`
+* `weather`
+* `myos`
+* `escape`
+
+---
+
+### `memory.log`
+
+Displays tracked system stats:
+
+* Visits
+* Mood
+* Weirdness
+* Secrets discovered
+
+---
+
+### `dont_open.txt`
+
+You were warned.
+
+---
+
+### Hidden Archive
+
+Certain actions unlock:
+`old_desktop.zip`
+
+---
+
+## 🧩 Game Systems
+
+### Mood System
+
+The entity becomes more aggressive depending on what you do.
+
+### Weirdness System
+
+Reality starts drifting:
+
+* Popups appear
+* Hidden icons unlock
+* Signal becomes unstable
+* The ending can trigger
+
+### Persistent Memory
+
+The system remembers:
+
+* Visits
+* Opened files
+* Secrets found
+* Last login
+
+---
+
+## 🛠️ Tech Stack
+
+* HTML5
+* CSS3
+* Vanilla JavaScript
+
+No frameworks.
+No libraries.
+Just pure browser chaos.
+
+---
+
+## 🚀 Running The Project
+
+### 1. Download the files
+
+Make sure all project files are together:
+
+```txt
+index.html
+main.js
+browser.js
+entity.js
+save.js
+style.css
+```
+
+---
+
+### 2. Open in browser
+
+Simply open:
+
+```txt
+index.html
+```
+
+That’s it.
+
+No installation required.
+
+---
+
+## 🎮 Controls
+
+| Action        | Control        |
+| ------------- | -------------- |
+| Select icon   | Single click   |
+| Open file/app | Double click   |
+| Move window   | Drag title bar |
+| Close window  | `x` button     |
+
+---
+
+## 🔍 Secrets
+
+Some events only happen if:
+
+* you stay idle
+* search specific words
+* repeatedly open forbidden files
+* increase weirdness enough
+
+The system watches patterns.
+
+---
+
+## 📂 Project Structure
+
+```txt
+.
+├── index.html
+├── main.js
+├── browser.js
+├── entity.js
+├── save.js
+└── style.css
+```
+
+---
+
+## 💡 Inspiration
+
+Inspired by:
+
+* Retro operating systems
+* Liminal horror
+* ARG aesthetics
+* Creepy desktop simulators
+* Experimental web games
+
+---
+
+## ⚠️ Warning
+
+MyOS is designed to feel unsettling.
+
+If the desktop starts acting strange…
+
+that means it’s working.
+
+---
+
+# YOU BELONG HERE.
